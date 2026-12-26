@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.0.0",
+  "trip": {
+    "title": "摩洛哥 · 2027 冬季自驾环线",
+    "date_start": "2027-01-30",
+    "date_end": "2027-02-13",
+    "ground_nights": 14,
+    "gateway": "CMN",
+    "timezone": "Africa/Casablanca",
+    "ramadan_estimated_start": "2027-02-08",
+    "updated_at": "2026-12-26"
+  },
+  "default_route_id": "plan-a-grand-loop",
+  "routes": [
+    {
+      "id": "plan-a-grand-loop",
+      "code": "A",
+      "role": "primary",
+      "name": "A 线 · 14 晚全明星大环线（西北角 + 蓝城 + 非斯 + 撒哈拉 + 双峡谷 + 红城 3 晚 + 索维拉 + 杰迪代）",
+      "badge": "主方案",
+      "summary": "14 晚单车顺时针全境闭环：完整纳入艾西拉/丹吉尔/得土安西北角，正午与安全高速高效赶路、杜绝下午空转，2/7 走出撒哈拉与双峡谷，马拉喀什连住 3 晚收放自如，返程顺停世遗葡萄牙地下蓄水池。",
+      "trigger_condition": "默认执行方案（出发前及 D05 非斯复查中/高阿特拉斯山路通行正常时采用）。",
+      "file": "data/itineraries/plan-a-grand-loop.json"
+    },
+    {
+      "id": "plan-b-winter-alt",
+      "code": "B",
+      "role": "fallback",
+      "name": "B 线 · 暖冬西海岸与苏斯河谷撤退线（含西北角 + 沃吕比利斯/梅克内斯 + 杰迪代/瓦利迪耶/索维拉 + 阿加迪尔/塔鲁丹特 + 红城 3 晚）",
+      "badge": "冬季备选",
+      "summary": "D01-D05 与 A 线完全一致（含西北角与非斯）；若 2 月初阿特拉斯山脉遇暴雪封路，D06 起转走零冰雪低海拔走廊：顺游沃吕比利斯与梅克内斯，沿大西洋一路南下杰迪代、瓦利迪耶、索维拉、暖冬阿加迪尔（塔加祖特湾）与苏斯河谷古城塔鲁丹特，经 A3 高速无雪北上马拉喀什连住 3 晚（含阿加菲石漠日落晚宴代偿撒哈拉）。",
+      "trigger_condition": "D05 在非斯确认中阿特拉斯（N8/N13）或高阿特拉斯（N9）存在冰雪封路/强制挂链风险时启用。",
+      "file": "data/itineraries/plan-b-winter-alt.json"
+    }
+  ],
+  "data_files": {
+    "places": "data/places.json",
+    "legs": "data/legs.json",
+    "guide": "data/guide.json"
+  },
+  "map": {
+    "basemap": "photos/map-morocco.svg",
+    "projection": "equirectangular",
+    "viewbox": [720, 660],
+    "bounds": {
+      "west": -10.7467,
+      "east": -2.8402,
+      "north": 36.1347,
+      "south": 30.0942
+    }
+  }
+}

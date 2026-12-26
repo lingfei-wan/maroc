@@ -1,0 +1,1071 @@
+{
+  "schema_version": "2.0.0",
+  "id": "plan-a-grand-loop",
+  "code": "A",
+  "name": "A 线 · 14 晚全明星大环线（含西北角 + 马拉喀什 3 晚 + 杰迪代顺停）",
+  "status": "ready",
+  "days": [
+    {
+      "day": 1,
+      "date": "2027-01-30",
+      "weekday": "周六",
+      "title": "CMN 机场 → 卡萨布兰卡",
+      "ramadan": false,
+      "blocks": [
+        {
+          "type": "cluster",
+          "cluster_ref": "casablanca",
+          "activities": [
+            {
+              "place_ref": "cmn_airport",
+              "action": "抵达汇合与门店提车",
+              "time_window": "15:00-16:30",
+              "duration_min": 90,
+              "transit_from_prev": null,
+              "priority": "must",
+              "note": "机场汇合后前往门店办手续并验车，拍全车身四角、油表、轮胎及里程留证"
+            }
+          ]
+        },
+        {
+          "type": "leg",
+          "leg_ref": "cmn_airport__casablanca",
+          "time_window": "16:30-17:20",
+          "buffer_min": 14,
+          "note": "A3 高速进城，优先直抵万豪酒店停车卸行李后再赴海滨看日落"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "casablanca",
+          "activities": [
+            {
+              "place_ref": "place_mohammed_v_casablanca",
+              "time_window": "17:25-17:55",
+              "duration_min": 30,
+              "transit_from_prev": "万豪地库停好车卸行李后，经联合国广场复古钟楼步行约 10 分钟即达",
+              "priority": "optional",
+              "note": "傍晚柔和金色斜光拍 1920 年代法式新摩尔市政厅钟楼、司法宫与喷泉鸽群；若首日提车延误可跳过，顺延至次日 10:10 清真寺导览后顺路快拍 25 分钟"
+            },
+            {
+              "place_ref": "hassan_ii_mosque",
+              "action": "大西洋日落与蓝调外景拍摄",
+              "time_window": "18:05-19:05",
+              "duration_min": 60,
+              "transit_from_prev": "自广场乘小出租约 8 分钟（或回万豪驾车直入清真寺地下停车场）",
+              "priority": "must",
+              "note": "冬季日落约 18:55，提前 50 分钟抵广场先拍礁石海浪、金色晚霞与蓝调亮灯外景，次日一早再入内导览"
+            },
+            {
+              "place_ref": "ricks_cafe_casablanca",
+              "time_window": "19:30-21:15",
+              "duration_min": 105,
+              "transit_from_prev": "驾车 6 分钟（或小出租约 8 分钟）",
+              "priority": "optional",
+              "note": "须提前官网预约晚市餐位，着装建议 Smart Casual；若长途飞行疲惫可回万豪酒店内用餐"
+            },
+            {
+              "place_ref": "casablanca_marriott_hotel",
+              "time_window": "21:30-22:00",
+              "duration_min": 30,
+              "transit_from_prev": "驾车 5 分钟返回万豪酒店车库",
+              "priority": "must",
+              "note": "万豪标准五星旗舰（2022 年末全面翻新），含免费停车与可靠供暖；次日早上吃饱自助早餐再出发"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2027-01-31",
+      "weekday": "周日",
+      "title": "卡萨布兰卡 → 拉巴特 → 艾西拉 → 丹吉尔",
+      "ramadan": false,
+      "blocks": [
+        {
+          "type": "cluster",
+          "cluster_ref": "casablanca",
+          "activities": [
+            {
+              "place_ref": "hassan_ii_mosque",
+              "action": "09:00 场次入内导览",
+              "time_window": "08:30-10:10",
+              "duration_min": 100,
+              "transit_from_prev": "万豪享用丰盛早餐并退房装车后，驾车 8 分钟至清真寺地下停车场",
+              "priority": "must",
+              "note": "周日冬季首场导览 09:00，提前 25-30 分钟现场购票（140 MAD）；须着长裤/过膝裙并遮肩"
+            }
+          ]
+        },
+        {
+          "type": "leg",
+          "leg_ref": "casablanca__rabat",
+          "time_window": "10:15-11:30",
+          "buffer_min": 9,
+          "note": "A1 沿海高速北上首都拉巴特"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "rabat",
+          "activities": [
+            {
+              "place_ref": "kasbah_des_oudayas",
+              "time_window": "11:35-12:30",
+              "duration_min": 55,
+              "transit_from_prev": "河口外围正规停车场步行 8 分钟",
+              "priority": "must",
+              "note": "重点拍乌达雅大门红砂岩马蹄拱、蓝白窄巷、大西洋河口观景台与安达卢西亚花园"
+            },
+            {
+              "place_ref": "hassan_tower_mausoleum",
+              "time_window": "12:40-13:15",
+              "duration_min": 35,
+              "transit_from_prev": "驾车 8 分钟至陵墓外围停车点",
+              "priority": "optional",
+              "note": "免费开放；拍红砂岩宣礼塔柱阵与穆罕默德五世皇家陵墓；不安排正式午餐，途中简食补给"
+            }
+          ]
+        },
+        {
+          "type": "leg",
+          "leg_ref": "rabat__asilah",
+          "time_window": "13:20-15:50",
+          "buffer_min": 13,
+          "note": "全程 A1/A5 封闭高速，利用正午强光高效北上直达大西洋壁画小镇艾西拉"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "asilah",
+          "activities": [
+            {
+              "place_ref": "asilah_medina_murals",
+              "action": "白墙壁画老城漫游与海崖日落",
+              "time_window": "16:00-18:55",
+              "duration_min": 175,
+              "transit_from_prev": "停老城东侧陆路正规停车场，步行 3 分钟穿 Bab Homar 城门入城",
+              "priority": "must",
+              "note": "冬季日落约 18:52；午后柔光拍纯白麦地那彩色壁画巷，日落前 30 分钟移步卡拉基亚海崖城墙拍大西洋晚霞"
+            }
+          ]
+        },
+        {
+          "type": "leg",
+          "leg_ref": "asilah__tangier",
+          "time_window": "19:00-19:50",
+          "buffer_min": 5,
+          "note": "日落后走 45 分钟全封闭 A5 高速安全直抵丹吉尔城西半山费尔蒙庄园"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "tangier",
+          "activities": [
+            {
+              "place_ref": "el_morocco_club_tangier",
+              "time_window": "20:15-21:45",
+              "duration_min": 90,
+              "transit_from_prev": "费尔蒙塔齐宫免费代客泊车卸行李后，乘小出租约 10 分钟至卡斯巴广场",
+              "priority": "optional",
+              "note": "周日晚市营业（周一公休），须提前预约并复核冬季周日晚市时段；若行车后偏好清静可直接在费尔蒙庄园内餐厅享用晚餐"
+            },
+            {
+              "place_ref": "fairmont_tazi_palace_tangier",
+              "time_window": "22:00-22:30",
+              "duration_min": 30,
+              "transit_from_prev": "乘小出租约 10 分钟返回城西半山费尔蒙庄园",
+              "priority": "must",
+              "note": "雅高旗下奢华五星皇宫酒店（2022 年末重开），免费代客泊车、全新独立暖气与丰盛自助早餐，次晨西赴斯帕特尔角省去穿城早高峰"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2027-02-01",
+      "weekday": "周一",
+      "title": "丹吉尔 → 得土安 → 舍夫沙万",
+      "ramadan": false,
+      "blocks": [
+        {
+          "type": "cluster",
+          "cluster_ref": "tangier",
+          "activities": [
+            {
+              "place_ref": "cap_spartel_tangier",
+              "time_window": "08:45-09:30",
+              "duration_min": 45,
+              "transit_from_prev": "费尔蒙庄园从容享丰盛早餐并退房取车后，由城西半山向西驾车仅约 15-18 分钟直抵海岬停车场（免穿城区早高峰）",
+              "priority": "must",
+              "note": "非洲西北尽头两海交汇灯塔，晴朗晨光隔直布罗陀海峡远眺西班牙海岸"
+            },
+            {
+              "place_ref": "caves_of_hercules_tangier",
+              "time_window": "09:40-10:30",
+              "duration_min": 50,
+              "transit_from_prev": "沿海岬公路向南驾车 5 分钟直达洞口停车场",
+              "priority": "must",
+              "note": "早段入洞人少（80 MAD），拍摄天然“倒置非洲地图”海蚀洞口逆光大剪影"
+            },
+            {
+              "place_ref": "tangier_kasbah_hafa",
+              "time_window": "10:55-12:15",
+              "duration_min": 80,
+              "transit_from_prev": "驾车约 20 分钟返回丹吉尔山顶卡斯巴广场外围停车场",
+              "priority": "optional",
+              "note": "漫步山顶白墙老城俯瞰港口海峡，可顺路至百年悬崖茶座 Café Hafa 喝杯薄荷茶远眺直布罗陀海峡"
+            }
+          ]
+        },
+        {
+          "type": "leg",
+          "leg_ref": "tangier__tetouan",
+          "time_window": "12:25-13:55",
+          "buffer_min": 12,
+          "note": "利用正午硬光沿 N2 东行抵安达卢西亚白城得土安；不安排正式午餐，途中简食补给"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "tetouan",
+          "activities": [
+            {
+              "place_ref": "tetouan_medina_ensanche",
+              "time_window": "14:00-15:20",
+              "duration_min": 80,
+              "transit_from_prev": "停新城广场地下车库步行直入哈桑二世广场与老城",
+              "priority": "optional",
+              "note": "短停领略西式殖民白墙骑楼广场无缝衔接世遗原生态白色麦地那的独特气质；若想更早抵蓝城也可缩短或跳过"
+            }
+          ]
+        },
+        {
+          "type": "leg",
+          "leg_ref": "tetouan__chefchaouen",
+          "time_window": "15:25-16:55",
+          "buffer_min": 11,
+          "note": "沿 N2 东南向进入里夫山区，仅 1h20m 全程清晰白天行车，日落前近 2 小时轻松抵达舍夫沙万"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "chefchaouen",
+          "activities": [
+            {
+              "place_ref": "spanish_mosque_chefchaouen",
+              "action": "山顶俯瞰蓝城金色日落",
+              "time_window": "17:25-19:00",
+              "duration_min": 95,
+              "transit_from_prev": "Dar Echchaouen 停好车卸行李后，由紧邻的 Ras El Maa 步道上坡步行约 20 分钟",
+              "priority": "must",
+              "note": "冬季日落约 18:49；黄金时刻看夕阳将蓝色山谷与里夫群峰染成暖金与深紫，山顶风大备防风羽绒与手机照明下山"
+            },
+            {
+              "place_ref": "cafe_clock_chefchaouen",
+              "time_window": "19:30-21:00",
+              "duration_min": 90,
+              "transit_from_prev": "下山穿蓝巷步行约 15 分钟",
+              "priority": "must",
+              "note": "周一全周无休照常营业（巴布苏尔周一公休），蓝白多层庭院享摩洛哥塔吉与特色枣泥奶昔"
+            },
+            {
+              "place_ref": "dar_echchaouen",
+              "time_window": "21:15-21:45",
+              "duration_min": 30,
+              "transit_from_prev": "步行约 10 分钟返回山坡住处",
+              "priority": "must",
+              "note": "舍夫沙万无国际连锁酒店，选带正规前台、免费停车位、现代供暖与壁炉的精品里亚德；次晨吃饱早餐早起拍无人蓝巷"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2027-02-02",
+      "weekday": "周二",
+      "title": "舍夫沙万 → 非斯",
+      "ramadan": false,
+      "blocks": [
+        {
+          "type": "cluster",
+          "cluster_ref": "chefchaouen",
+          "activities": [
+            {
+              "place_ref": "callejon_el_asri",
+              "action": "清晨无人蓝巷街拍",
+              "time_window": "08:00-10:15",
+              "duration_min": 135,
+              "transit_from_prev": "住处早餐后步行 8 分钟进入老城高处蓝巷",
+              "priority": "must",
+              "note": "冬季日出约 08:21，趁商铺未开、游客极少且晨光柔和慢拍群青阶梯巷与猫巷"
+            },
+            {
+              "place_ref": "place_outa_el_hammam",
+              "action": "日间卡斯巴城堡与广场拍摄",
+              "time_window": "10:20-11:10",
+              "duration_min": 50,
+              "transit_from_prev": "步行 5 分钟",
+              "priority": "optional",
+              "note": "拍土红堡垒与蓝墙日间撞色（可选入卡斯巴花园博物馆 80 MAD）；昨日已拍西班牙清真寺日落，上午拍完即回住处取车南下"
+            }
+          ]
+        },
+        {
+          "type": "leg",
+          "leg_ref": "chefchaouen__fes",
+          "time_window": "11:30-15:30",
+          "buffer_min": 20,
+          "note": "完美利用正午硬光沿 N13 经瓦赞南下，全程白天安全行车，15:30 从容抵非斯；不安排正式午餐，途中简食补给"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "fes",
+          "activities": [
+            {
+              "place_ref": "royal_palace_fes",
+              "time_window": "16:15-16:45",
+              "duration_min": 30,
+              "transit_from_prev": "15:30 抵非斯后先将车停于老城西缘 Place Batha 看守停车场（提前联系 Riad Fès 派推车行李员步行 3-7 分钟接走大箱办入住），随后自巴塔广场乘小出租或轻装驾车约 8 分钟至阿拉维广场",
+              "priority": "optional",
+              "note": "午后斜光外观拍摄七扇巨型雕花金铜大门与对称马赛克立面，顺路扫一眼邻近犹太区木阳台"
+            },
+            {
+              "place_ref": "merenid_tombs_fes",
+              "action": "古城全景日落与晚祷氛围",
+              "time_window": "17:15-18:50",
+              "duration_min": 95,
+              "transit_from_prev": "乘小出租或轻装驾车约 15 分钟直上北山观景公路（返城停回 Place Batha 看守车场）",
+              "priority": "must",
+              "note": "冬季日落约 18:45，俯瞰千年非斯麦地那金光、炊烟与全城宣礼声；日落后即下山返回 Place Batha 步行入驻里亚德"
+            },
+            {
+              "place_ref": "cafe_clock_fes",
+              "time_window": "19:30-20:45",
+              "duration_min": 75,
+              "transit_from_prev": "自 Riad Fès 步行约 5-8 分钟即达布日卢蓝门旁的 Cafe Clock（免打车）",
+              "priority": "optional",
+              "note": "招牌香料骆驼肉汉堡与特色枣泥奶昔，氛围轻松适合跨城驾驶后的首晚晚餐（或直接在 Riad Fès 内享精致摩洛哥晚餐）"
+            },
+            {
+              "place_ref": "riad_fes_relais_chateaux",
+              "time_window": "21:00-21:30",
+              "duration_min": 30,
+              "transit_from_prev": "餐后步行约 5-8 分钟返回 Riad Fès 庭院",
+              "priority": "must",
+              "note": "连住 2 晚；罗莱夏朵顶级奢华里亚德，紧邻巴塔广场（自驾停 Place Batha 24h 看守车场），客房独立暖气可靠，露天天井穿行披保暖外套"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2027-02-03",
+      "weekday": "周三",
+      "title": "非斯",
+      "ramadan": false,
+      "blocks": [
+        {
+          "type": "cluster",
+          "cluster_ref": "fes",
+          "activities": [
+            {
+              "place_ref": "bab_bou_jeloud",
+              "time_window": "09:00-09:25",
+              "duration_min": 25,
+              "transit_from_prev": "于 Riad Fès 庭院享用精致早餐后，步行约 6-8 分钟即达布日卢蓝门",
+              "priority": "must",
+              "note": "从老城西侧高点布日卢蓝门切入，沿塔拉大街自西向东一路下坡串联核心古迹最省体力"
+            },
+            {
+              "place_ref": "bou_inania_madrasa",
+              "time_window": "09:30-10:20",
+              "duration_min": 50,
+              "transit_from_prev": "沿塔拉大街向东步行 4 分钟",
+              "priority": "must",
+              "note": "精雕雪松木窗格、灰泥浮雕与马赛克中庭（20 MAD 现金），趁早避开午间礼拜暂停"
+            },
+            {
+              "place_ref": "al_attarine_madrasa",
+              "time_window": "10:35-11:25",
+              "duration_min": 50,
+              "transit_from_prev": "穿行塔拉大街与香料市集向东步行 12 分钟",
+              "priority": "must",
+              "note": "细节密度极高的 14 世纪神学院（20 MAD 现金），出院顺路看卡鲁因清真寺外门与铜匠广场敲铜作坊"
+            },
+            {
+              "place_ref": "chouara_tannery",
+              "time_window": "11:35-12:55",
+              "duration_min": 80,
+              "transit_from_prev": "向东北步行 8 分钟",
+              "priority": "must",
+              "note": "周三上午至正午工匠作业活跃、染池色彩鲜明且光线理想；登多座皮具店天台切换俯拍角度（参考小费 10-30 MAD/人）；不排正式午餐，途中可随手购鲜榨果汁/坚果小吃垫腹"
+            },
+            {
+              "place_ref": "art_naji_pottery_fes",
+              "time_window": "13:45-15:15",
+              "duration_min": 90,
+              "transit_from_prev": "出老城东/南边乘小出租约 15 分钟前往南郊陶艺区",
+              "priority": "optional",
+              "note": "完整观摩手工凿切泽利格马赛克、钴蓝陶器手绘与传统土窑；结束后乘小出租返 Place Batha 城门入口步行 3-7 分钟回 Riad Fès 休整洗漱"
+            },
+            {
+              "place_ref": "dar_roumana_fes",
+              "time_window": "19:00-20:45",
+              "duration_min": 105,
+              "transit_from_prev": "Riad Fès 休整后步行至 Place Batha 乘小出租约 10 分钟至老城北缘入口步行接入",
+              "priority": "must",
+              "note": "须提前官网预约；非斯顶尖摩洛哥-地中海融合精品晚餐"
+            },
+            {
+              "place_ref": "riad_fes_relais_chateaux",
+              "time_window": "21:00-21:30",
+              "duration_min": 30,
+              "transit_from_prev": "出老城北缘乘小出租约 10 分钟返 Place Batha 后步行 3-7 分钟回酒店",
+              "priority": "must",
+              "note": "当晚复查中阿特拉斯（N8/N13 伊夫兰-米德勒特）及未来 4 天 N9 山口气象与降雪预警，确认次日按 A 线进山或启用冬季撤退预案；同时预约次晨前台行李推车送箱至巴塔广场车场"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2027-02-04",
+      "weekday": "周四",
+      "title": "非斯 → 米德勒特",
+      "ramadan": false,
+      "blocks": [
+        {
+          "type": "leg",
+          "leg_ref": "fes__midelt",
+          "time_window": "09:30-14:30",
+          "buffer_min": 98,
+          "note": "于 Riad Fès 享丰盛早餐，提前 20 分钟联系前台派行李推车送大箱至 Place Batha 看守停车场取车出发；沿 N8 经伊夫兰与阿兹鲁雪松林（路边短停观野生巴巴里猕猴），再转 N13 翻越中阿特拉斯垭口直抵米德勒特；不安排正式午餐，途中简食补给"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "midelt",
+          "activities": [
+            {
+              "place_ref": "kasbah_myriem_midelt",
+              "time_window": "15:10-16:25",
+              "duration_min": 75,
+              "transit_from_prev": "进镇加满油箱并至米德勒特别墅里亚德封闭院内停放行李后，沿柏油路驾车 5-8 分钟直达",
+              "priority": "optional",
+              "note": "15:00 下午场开门；拍静谧红土修道院庭院、柏柏尔织绣作坊及午后顺光下的 3757 米阿亚希雪山背景"
+            },
+            {
+              "place_ref": "riad_villa_midelt",
+              "action": "办理入住、壁炉暖身与预约热晚餐",
+              "time_window": "16:45-21:00",
+              "duration_min": 255,
+              "transit_from_prev": "驾车 5-8 分钟返回米德勒特别墅里亚德封闭私家院内车场",
+              "priority": "must",
+              "note": "米德勒特口碑顶尖的精品花园里亚德，含免费封闭院内停车、冷暖空调与壁炉空间；高原夜冷（近 0°C），在壁炉暖气房休整并享用提前预约的店内烛光摩洛哥塔吉热晚餐，次晨吃饱早餐再下撒哈拉"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2027-02-05",
+      "weekday": "周五",
+      "title": "米德勒特 → 梅尔祖卡",
+      "ramadan": false,
+      "blocks": [
+        {
+          "type": "leg",
+          "leg_ref": "midelt__merzouga",
+          "time_window": "08:45-13:45",
+          "buffer_min": 62,
+          "note": "沿 N13 穿越济兹峡谷隧道，务必在济兹棕榈河谷全景台（Vallée du Ziz）短停俯拍万株椰枣绿洲与荒漠断崖，再经拉希迪耶、伊尔富德转 R702 直抵梅尔祖卡；不安排正式午餐，途中简食补给"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "merzouga",
+          "activities": [
+            {
+              "place_ref": "khamlia_gnawa_house",
+              "time_window": "14:15-15:15",
+              "duration_min": 60,
+              "transit_from_prev": "沿柏油路向南驾车 10 分钟直达卡姆利亚村口",
+              "priority": "optional",
+              "note": "入沙丘前体验非遗格纳瓦（Gnawa）白袍乐师现场鼓乐与沙漠薄荷茶，演后按惯例给 30-50 MAD/人小费即可"
+            },
+            {
+              "place_ref": "erg_chebbi_dunes",
+              "action": "4x4 入沙接驳与红金沙脊日落（可选骑马/向导摄影）",
+              "time_window": "16:00-19:00",
+              "duration_min": 180,
+              "transit_from_prev": "15:30 按 Desert Luxury Camp 官网直订确认的梅尔祖卡柏油路看守集合点停车，换乘 4x4 深入尔格切比高沙海",
+              "priority": "must",
+              "note": "冬季日落约 18:54；可提前向营地预约日落骑马（Horseback Riding）及向导摄影（Guided Photography）付费体验，提前 40 分钟登高沙脊拍赤金阴阳分界线，备防风羽绒与相机防沙套"
+            },
+            {
+              "place_ref": "desert_luxury_camp_merzouga",
+              "action": "营地晚餐、篝火星空与入住",
+              "time_window": "19:15-22:00",
+              "duration_min": 165,
+              "transit_from_prev": "从营地旁高沙脊步行 5 分钟回帐篷区",
+              "priority": "must",
+              "note": "撒哈拉尔格切比标杆级豪华营地（一泊二食）；入住配独立冷暖空调与独立热水卫浴的皇家/穹顶帐，晚餐后享篝火鼓乐与冬季清冽银河"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "date": "2027-02-06",
+      "weekday": "周六",
+      "title": "梅尔祖卡 → 托德拉峡谷 → 达德斯峡谷",
+      "ramadan": false,
+      "blocks": [
+        {
+          "type": "cluster",
+          "cluster_ref": "merzouga",
+          "activities": [
+            {
+              "place_ref": "erg_chebbi_dunes",
+              "action": "撒哈拉沙脊日出与逆光沙纹（可选日出骑马/摄影）",
+              "time_window": "07:30-09:00",
+              "duration_min": 90,
+              "transit_from_prev": "营地帐篷步行 10 分钟登东侧高沙脊",
+              "priority": "must",
+              "note": "冬季日出约 08:07，趁晨风抹平脚印拍细腻逆光沙纹（可选衔接日出骑马/向导摄影）；09:00 回营地享热早餐并乘 4x4 返回集合点取车"
+            }
+          ]
+        },
+        {
+          "type": "leg",
+          "leg_ref": "merzouga__todra_gorge",
+          "time_window": "10:00-13:15",
+          "buffer_min": 13,
+          "note": "经里萨尼与古地下暗渠遗址沿铺装干线西行直抵廷吉尔，不安排正式午餐，途中简食补给"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "todra_gorge",
+          "activities": [
+            {
+              "place_ref": "tinghir_oasis_viewpoint",
+              "time_window": "13:20-13:45",
+              "duration_min": 25,
+              "transit_from_prev": "R703 进谷公路高崖观景带路边停靠",
+              "priority": "optional",
+              "note": "俯拍绵延翡翠椰枣绿洲与赭红古土堡群在戈壁间切出的强烈色彩反差"
+            },
+            {
+              "place_ref": "todra_gorge_canyon",
+              "time_window": "13:55-14:55",
+              "duration_min": 60,
+              "transit_from_prev": "继续沿 R703 驾车 10 分钟入谷底核心段停车",
+              "priority": "must",
+              "note": "正午后阳光直射 300 米垂直红岩绝壁，为谷底最通透明亮的拍摄时段；漫步最窄 600 米清溪走廊"
+            }
+          ]
+        },
+        {
+          "type": "leg",
+          "leg_ref": "todra_gorge__dades_gorges",
+          "time_window": "15:00-16:30",
+          "buffer_min": 12,
+          "note": "沿 N10 西行至布马勒达德斯转 R704 北上入达德斯峡谷，全程白天行驶"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "dades_gorges",
+          "activities": [
+            {
+              "place_ref": "monkey_fingers_dades",
+              "time_window": "16:35-17:20",
+              "duration_min": 45,
+              "transit_from_prev": "R704 沿线观景停靠点路边停靠",
+              "priority": "optional",
+              "note": "黄昏斜阳照射下的圆丘风化红砂岩群，色彩浓烈如火星地貌；发卡弯留至次晨清爽光线拍摄，避免入暮山路返程"
+            },
+            {
+              "place_ref": "hotel_xaluca_dades",
+              "action": "办理入住、暖气休整与半食宿晚餐",
+              "time_window": "17:45-21:00",
+              "duration_min": 195,
+              "transit_from_prev": "沿 R704 下行驾车约 20 分钟至谷口高地酒店私家车场",
+              "priority": "must",
+              "note": "在日落前抵达入住，彻底避开峡谷夜行；区域连锁沙卢卡酒店供暖强劲、带水疗及高质量半食宿自助晚早餐"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "date": "2027-02-07",
+      "weekday": "周日",
+      "title": "达德斯峡谷 → 瓦尔扎扎特 → 阿伊特本哈杜 → 瓦尔扎扎特",
+      "ramadan": false,
+      "blocks": [
+        {
+          "type": "cluster",
+          "cluster_ref": "dades_gorges",
+          "activities": [
+            {
+              "place_ref": "tisdrine_hairpin_viewpoint",
+              "action": "蛇形发卡弯公路晨光俯拍",
+              "time_window": "08:45-09:50",
+              "duration_min": 65,
+              "transit_from_prev": "酒店吃饱自助早餐退房装车后，沿 R704 上山驾车约 25 分钟至崖顶观景台",
+              "priority": "must",
+              "note": "清晨通透光线与零赶路压力，在崖顶露台垂直俯拍多级“Z”字折叠盘山公路，喝杯热薄荷茶即折返南下"
+            }
+          ]
+        },
+        {
+          "type": "leg",
+          "leg_ref": "dades_gorges__ouarzazate",
+          "time_window": "10:00-12:25",
+          "buffer_min": 11,
+          "note": "出 R704 沿 N10“千堡之路”经玫瑰谷与斯库拉棕榈绿洲西行至瓦尔扎扎特；不安排正式午餐，途中简食补给"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "ouarzazate",
+          "activities": [
+            {
+              "place_ref": "kasbah_taourirt_ouarzazate",
+              "time_window": "12:45-13:25",
+              "duration_min": 40,
+              "transit_from_prev": "中午抵瓦尔扎扎特后顺路先赴柏柏尔宫殿酒店寄存/卸下大箱行李并办理手续，再轻装驾车 5 分钟至城堡对面正规停车场",
+              "priority": "optional",
+              "note": "顺光拍格拉维泥砖宫殿红土塔楼与彩绘雪松木厅堂（30 MAD）；顺便在镇区补满油箱"
+            },
+            {
+              "place_ref": "atlas_film_studios",
+              "time_window": "13:35-14:20",
+              "duration_min": 45,
+              "transit_from_prev": "沿 N9 向西驾车 10 分钟直达片场停车场",
+              "priority": "optional",
+              "note": "参观古埃及/古罗马史诗电影实景基地（80 MAD 导览）；若偏好将下午全部留给阿伊特本哈杜可跳过直行"
+            }
+          ]
+        },
+        {
+          "type": "leg",
+          "leg_ref": "ouarzazate__ait_benhaddou",
+          "time_window": "14:25-15:05",
+          "buffer_min": 5,
+          "note": "N9 转铺装 P1506 支线直抵阿伊特本哈杜（行李已存瓦尔扎扎特酒店，轻装往返）"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "ait_benhaddou",
+          "activities": [
+            {
+              "place_ref": "ksar_ait_benhaddou",
+              "action": "红土筑垒村穿行、登顶古粮仓与日落全景",
+              "time_window": "15:15-18:45",
+              "duration_min": 210,
+              "transit_from_prev": "直抵古村入口正规停车场，步行过乌尼拉河桥轻装入村",
+              "priority": "must",
+              "note": "冬季日落约 18:34；下午慢穿世遗红土古村与《权游》城门，日落前登顶古粮仓俯瞰全谷染成炽烈赤红，拍完日落即驱车返城"
+            }
+          ]
+        },
+        {
+          "type": "leg",
+          "leg_ref": "ait_benhaddou__ouarzazate",
+          "time_window": "18:50-19:30",
+          "buffer_min": 5,
+          "note": "日落后沿 P1506 接 N9 铺装公路驾车约 35 分钟返回瓦尔扎扎特市区，注意夜间减速避让路边行人"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "ouarzazate",
+          "activities": [
+            {
+              "place_ref": "berbere_palace_ouarzazate",
+              "action": "入住休整与酒店半食宿晚餐",
+              "time_window": "19:35-21:30",
+              "duration_min": 115,
+              "transit_from_prev": "返抵瓦尔扎扎特柏柏尔宫殿酒店免费停车场",
+              "priority": "must",
+              "note": "好莱坞剧组御用五星大酒店满血休整，强劲中央全屋暖气、带深浴缸双床房与丰盛半食宿晚早餐；当晚务必复查高阿特拉斯 N9（Tizi n’Tichka 山口，2260m）封雪通告，确认次日直翻或改南线绕行"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "date": "2027-02-08",
+      "weekday": "周一",
+      "title": "瓦尔扎扎特 → 马拉喀什",
+      "ramadan": true,
+      "blocks": [
+        {
+          "type": "leg",
+          "leg_ref": "ouarzazate__marrakesh",
+          "time_window": "08:30-12:45",
+          "buffer_min": 52,
+          "note": "柏柏尔宫殿吃饱丰盛自助早餐提早半小时出发；全程沿 N9 翻越高阿特拉斯 Tizi n’Tichka 山口（2260m，禁走泰卢埃近道），山口观景台短停远眺雪峰；不安排正式午餐，途中简食补给"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "marrakesh",
+          "activities": [
+            {
+              "place_ref": "koutoubia_mosque_marrakesh",
+              "time_window": "14:15-15:00",
+              "duration_min": 45,
+              "transit_from_prev": "N9 下山直入城东南 Al Maaden 顺路抵马拉喀什柏悦免费代客泊车卸行李并略作休整，随后乘出租约 15-20 分钟至库图比亚花园",
+              "priority": "must",
+              "note": "午后斜光拍 77 米红砂岩宣礼塔、棕榈玫瑰花园与北侧古柱地基，快速建立红城空间感"
+            },
+            {
+              "place_ref": "jemaa_el_fnaa",
+              "action": "广场漫游、斋月日落开斋与不夜夜市",
+              "time_window": "15:15-18:30",
+              "duration_min": 195,
+              "transit_from_prev": "向东步行 5 分钟即达广场主区",
+              "priority": "must",
+              "note": "斋月首日（UTC+0 日落约 18:10）：先逛周边市集，日落前约 40 分钟上东侧天台见证开斋瞬间短暂宁静与随后沸腾升烟的露天夜市"
+            },
+            {
+              "place_ref": "nomad_marrakesh",
+              "time_window": "19:30-21:15",
+              "duration_min": 105,
+              "transit_from_prev": "穿香料市集步行约 8 分钟",
+              "priority": "must",
+              "note": "须提前官网预约；摩登摩洛哥风味人气餐厅，俯瞰 Rahba Kedima 香料广场夜色（若翻山后想多享柏悦庄园与水疗，亦可灵活改在柏悦内 Tfaya 餐厅用晚餐）"
+            },
+            {
+              "place_ref": "park_hyatt_marrakech",
+              "time_window": "21:35-22:05",
+              "duration_min": 30,
+              "transit_from_prev": "至广场边缘乘小出租约 20 分钟返回城东南 Al Maaden 柏悦庄园",
+              "priority": "must",
+              "note": "马拉喀什首晚奢华洗尘：2024 年新开顶级低密庄园，免费代客泊车、全新暖气、2200㎡ 水疗与超大室内恒温泳池，远眺高阿特拉斯雪山"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "date": "2027-02-09",
+      "weekday": "周二",
+      "title": "马拉喀什",
+      "ramadan": true,
+      "blocks": [
+        {
+          "type": "cluster",
+          "cluster_ref": "marrakesh",
+          "activities": [
+            {
+              "place_ref": "jardin_majorelle",
+              "time_window": "08:30-10:00",
+              "duration_min": 90,
+              "transit_from_prev": "清晨于柏悦享早餐后退房装车，驾车约 20 分钟先顺路至梅纳拉区恩菲斯艾美（Le Méridien N'Fis）免费院内停车并寄存大箱（或直接停马若雷勒正规车场、午后回艾美办入住），预留比老城边早出门约 15 分钟衔接 08:30 首场",
+              "priority": "must",
+              "note": "提前官网锁定 08:30 首场电子票（170 MAD / 含柏柏尔博物馆 230 MAD），避开旅游团独享钴蓝建筑与仙人掌晨光"
+            },
+            {
+              "place_ref": "ysl_museum_marrakesh",
+              "time_window": "10:15-11:30",
+              "duration_min": 75,
+              "transit_from_prev": "步行 2 分钟即达隔壁展馆",
+              "priority": "must",
+              "note": "周二正常开放（避开周三闭馆），与花园连场官网购票（140 MAD）；细赏陶土镂空砖建筑与圣罗兰高定藏品"
+            },
+            {
+              "place_ref": "ben_youssef_madrasa",
+              "time_window": "12:00-13:15",
+              "duration_min": 75,
+              "transit_from_prev": "乘小出租约 10 分钟至老城北口步行接入",
+              "priority": "must",
+              "note": "卡在斋月古迹午后提前闭馆前完成入内（50 MAD 现金）；主水池倒影与二层学生斗室雕窗极出片"
+            },
+            {
+              "place_ref": "maison_de_la_photographie",
+              "time_window": "13:30-14:45",
+              "duration_min": 75,
+              "transit_from_prev": "老城内步行 5 分钟",
+              "priority": "optional",
+              "note": "百年摩洛哥老照片档案馆（100 MAD）及老城最高雪山天台；不安排正式午餐，下午可连逛周边手工艺市集或回恩菲斯艾美办入住休整"
+            },
+            {
+              "place_ref": "dar_yacout_marrakesh",
+              "time_window": "19:30-21:45",
+              "duration_min": 135,
+              "transit_from_prev": "恩菲斯艾美换装休整后乘小出租约 10 分钟至老城西北缘",
+              "priority": "must",
+              "note": "须提前官网预约；烛光宫殿式里亚德多道式皇室盛宴（周二避开阿尔法西亚公休日）"
+            },
+            {
+              "place_ref": "le_meridien_nfis_marrakech",
+              "time_window": "22:00-22:30",
+              "duration_min": 30,
+              "transit_from_prev": "乘小出租约 10 分钟返回梅纳拉区恩菲斯艾美酒店",
+              "priority": "must",
+              "note": "马拉喀什后 2 晚舒适锚点（连住 2 晚）；万豪标准五星花园酒店，免费院内泊车、可靠暖气且往返老城/餐厅便捷；若次晨预订日出热气球需早睡备防风羽绒"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "date": "2027-02-10",
+      "weekday": "周三",
+      "title": "马拉喀什",
+      "ramadan": true,
+      "blocks": [
+        {
+          "type": "cluster",
+          "cluster_ref": "marrakesh",
+          "activities": [
+            {
+              "place_ref": "marrakesh_hot_air_balloon",
+              "action": "高阿特拉斯雪山日出热气球飞行",
+              "time_window": "06:15-09:30",
+              "duration_min": 195,
+              "transit_from_prev": "航司 4x4 专车于恩菲斯艾美（Le Méridien N'Fis）大堂往返接送至北郊帕尔默莱起飞场",
+              "priority": "optional",
+              "note": "须提前官网预约（约 1700 MAD/人，含落地柏柏尔早餐）；高空俯瞰红土村落与白雪高阿特拉斯雪峰，如不飞可自然睡醒享酒店丰盛自助早餐"
+            },
+            {
+              "place_ref": "dar_el_bacha_marrakesh",
+              "time_window": "10:15-11:45",
+              "duration_min": 90,
+              "transit_from_prev": "返恩菲斯艾美略作梳洗后乘小出租约 8-10 分钟至老城西缘步行接入",
+              "priority": "must",
+              "note": "周三正常开放（周一闭馆），60-70 MAD；欣赏黑白大理石柑橘中庭、交汇博物馆及传奇 Bacha Coffee 历史宫殿"
+            },
+            {
+              "place_ref": "le_jardin_secret_marrakesh",
+              "time_window": "12:00-13:30",
+              "duration_min": 90,
+              "transit_from_prev": "沿老城主巷向东步行约 8 分钟",
+              "priority": "optional",
+              "note": "古典伊斯兰四分天堂花园（100 MAD，登塔俯拍老城屋顶另加 40 MAD）；下午从容逛老城手工铜器/织毯市集或回恩菲斯艾美花园休整与水疗"
+            },
+            {
+              "place_ref": "al_fassia_gueliz",
+              "time_window": "19:30-21:15",
+              "duration_min": 105,
+              "transit_from_prev": "恩菲斯艾美休整后乘小出租约 8-10 分钟至盖利兹新城",
+              "priority": "must",
+              "note": "周三正常营业，须提前预约；全女性团队主理的传奇摩洛哥传统菜，吃齐马拉喀什三家代表餐厅（斋月晚市无酒精）"
+            },
+            {
+              "place_ref": "le_meridien_nfis_marrakech",
+              "time_window": "21:30-22:00",
+              "duration_min": 30,
+              "transit_from_prev": "乘小出租约 8-10 分钟返回恩菲斯艾美",
+              "priority": "must",
+              "note": "打包整理，次晨游完南老城双宫殿即正午启程赴索维拉"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "date": "2027-02-11",
+      "weekday": "周四",
+      "title": "马拉喀什 → 索维拉",
+      "ramadan": true,
+      "blocks": [
+        {
+          "type": "cluster",
+          "cluster_ref": "marrakesh",
+          "activities": [
+            {
+              "place_ref": "bahia_palace_marrakesh",
+              "time_window": "09:00-10:25",
+              "duration_min": 85,
+              "transit_from_prev": "恩菲斯艾美早餐退房装车后，驾车至南城门外正规车场（或寄存行李打车）约 10 分钟即达",
+              "priority": "must",
+              "note": "09:00 开门即入（100 MAD），趁斋月上午人少光透拍彩玻厅堂、彩绘雪松木穹顶与大理石大庭院"
+            },
+            {
+              "place_ref": "el_badi_palace_marrakesh",
+              "time_window": "10:40-11:55",
+              "duration_min": 75,
+              "transit_from_prev": "步行约 10 分钟",
+              "priority": "must",
+              "note": "16 世纪下沉橘林巨型夯土废墟（100 MAD），拍红墙倒影、白鹳巢与 12 世纪库图比亚古宣讲坛"
+            }
+          ]
+        },
+        {
+          "type": "leg",
+          "leg_ref": "marrakesh__essaouira",
+          "time_window": "12:15-15:25",
+          "buffer_min": 23,
+          "note": "完美利用正午硬光沿 N8 西行穿阿甘树平原直抵大西洋风城索维拉（注意沿途测速）；不安排正式午餐，途中简食补给"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "essaouira",
+          "activities": [
+            {
+              "place_ref": "skala_de_la_ville_essaouira",
+              "action": "海防古铜炮台与大西洋礁石日落",
+              "time_window": "16:00-18:15",
+              "duration_min": 135,
+              "transit_from_prev": "海滨美憬阁（Le Médina MGallery）停好车卸行李后，沿滨海大道步行约 15 分钟入老城西墙",
+              "priority": "must",
+              "note": "斋月时区（UTC+0）大西洋日落约 18:15；免费拍 18 世纪古铜大炮阵、《权游》海防城墙与金色惊涛，备防风外套"
+            },
+            {
+              "place_ref": "la_table_by_madada",
+              "time_window": "19:30-21:15",
+              "duration_min": 105,
+              "transit_from_prev": "老城步行约 10 分钟至港区石拱仓库",
+              "priority": "must",
+              "note": "提前预约并复核斋月开餐时段；主打当日直捕大西洋海鲜与摩法融合风味（备选同级 Umia）"
+            },
+            {
+              "place_ref": "sofitel_essaouira_beach_spa",
+              "time_window": "21:30-22:00",
+              "duration_min": 30,
+              "transit_from_prev": "沿滨海步道步行约 10 分钟返回酒店",
+              "priority": "must",
+              "note": "雅高美憬阁海滨五星旗舰（Le Médina MGallery，注意勿与城南 10 分钟车程的高尔夫索菲特混淆），紧邻老城且具现代暖气防冬季海风湿冷，配室内恒温海水浴水疗池与滨海停车"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "date": "2027-02-12",
+      "weekday": "周五",
+      "title": "索维拉 → 杰迪代（顺停 1h）→ 卡萨布兰卡",
+      "ramadan": true,
+      "blocks": [
+        {
+          "type": "cluster",
+          "cluster_ref": "essaouira",
+          "activities": [
+            {
+              "place_ref": "essaouira_fishing_port_skala",
+              "time_window": "09:00-10:30",
+              "duration_min": 90,
+              "transit_from_prev": "酒店丰盛早餐后，沿海岸步道步行约 10 分钟抵渔港码头",
+              "priority": "must",
+              "note": "上午渔船归港最富生机，拍成排钴蓝木渔船与漫天海鸥，购票（60 MAD）登海港炮台圆石窗框拍古城全景"
+            },
+            {
+              "place_ref": "essaouira_medina_thuya",
+              "time_window": "10:40-11:50",
+              "duration_min": 70,
+              "transit_from_prev": "穿海军门步行 5 分钟进入麦地那",
+              "priority": "must",
+              "note": "漫步 18 世纪规整棋盘式白墙蓝窗街巷、画廊与城墙下崖柏木镶嵌工坊；随后回酒店取车启程北上"
+            }
+          ]
+        },
+        {
+          "type": "leg",
+          "leg_ref": "essaouira__el_jadida",
+          "time_window": "12:00-15:45",
+          "buffer_min": 11,
+          "note": "利用正午至午后经萨菲接 A1 高速直抵杰迪代，恰好衔接 15:00 地下蓄水池下午场开放；不安排正式午餐，途中简食补给"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "el_jadida",
+          "activities": [
+            {
+              "place_ref": "portuguese_cistern_el_jadida",
+              "time_window": "15:50-16:40",
+              "duration_min": 50,
+              "transit_from_prev": "停葡萄牙城门外公共车位步行 5 分钟即达",
+              "priority": "must",
+              "note": "顺停 1 小时核心精华！趁下午场（15:00-18:30）拍 16 世纪世遗曼努埃尔哥特石柱穹顶与浅水镜面绝对对称倒影（60 MAD）"
+            },
+            {
+              "place_ref": "mazagan_portuguese_citadel",
+              "action": "海防城墙与大西洋棱堡速览",
+              "time_window": "16:45-17:10",
+              "duration_min": 25,
+              "transit_from_prev": "出蓄水池步行 3 分钟登天使棱堡城墙",
+              "priority": "optional",
+              "note": "顺脚登城墙拍海门、大西洋浪涌与欧式星堡城垛后即取车赴卡萨"
+            }
+          ]
+        },
+        {
+          "type": "leg",
+          "leg_ref": "el_jadida__casablanca",
+          "time_window": "17:15-18:45",
+          "buffer_min": 9,
+          "note": "全程 A1 双向封闭高速平稳北上卡萨布兰卡，黄昏进城安全舒适"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "casablanca",
+          "activities": [
+            {
+              "place_ref": "le_cabestan_casablanca",
+              "time_window": "19:30-20:55",
+              "duration_min": 85,
+              "transit_from_prev": "万豪停放行李略作整理后，乘小出租约 12 分钟至 El Hank 海崖",
+              "priority": "must",
+              "note": "须提前官网预约临海餐位；直面大西洋拍岸巨浪的卡萨传奇海景餐厅（斋月晚市照常开放），精炼用完收官晚餐即趁斋月夜潮赴哈布斯新城"
+            },
+            {
+              "place_ref": "quartier_habous_casablanca",
+              "action": "斋月周五夜游新麦地那石拱廊与甜品街区",
+              "time_window": "21:10-22:15",
+              "duration_min": 65,
+              "transit_from_prev": "餐后自 El Hank 海崖乘小出租约 15 分钟至哈布斯新城石拱长廊",
+              "priority": "optional",
+              "note": "D14 恰逢斋月周五夜（21:00 后开斋礼拜结束正值当地夜生活高峰），石拱廊亮灯、茶馆与部分糕点/手信铺重开，氛围极佳；注：百年 Bennis 甜品铺热门款晚间可能售罄，可顺买余货或主赏新摩尔拱廊夜景"
+            },
+            {
+              "place_ref": "casablanca_marriott_hotel",
+              "time_window": "22:25-22:55",
+              "duration_min": 30,
+              "transit_from_prev": "自哈布斯新城乘小出租约 10 分钟返回万豪酒店",
+              "priority": "must",
+              "note": "最后一晚住回熟悉的万豪标准五星旗舰（免费停车与稳定暖气），打包核对护照、退税单与次晨还车满油动线"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "date": "2027-02-13",
+      "weekday": "周六",
+      "title": "卡萨布兰卡 → CMN 机场",
+      "ramadan": true,
+      "blocks": [
+        {
+          "type": "leg",
+          "leg_ref": "casablanca__cmn_airport",
+          "time_window": "09:15-10:15",
+          "buffer_min": 24,
+          "note": "酒店早起吃饱自助早餐并退房装车，沿 A3 高速直奔 CMN 机场，临近机场出口前顺路加满油箱"
+        },
+        {
+          "type": "cluster",
+          "cluster_ref": "casablanca",
+          "activities": [
+            {
+              "place_ref": "cmn_airport",
+              "action": "还车与离境",
+              "time_window": "10:15-13:00",
+              "duration_min": 165,
+              "transit_from_prev": null,
+              "priority": "must",
+              "note": "10:30 前完成租车门店满油验收、拍还车里程油表留底并索取押金解冻凭证，随后赴航站楼办理值机、退税与出境安检"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

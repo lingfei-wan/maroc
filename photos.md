@@ -170,6 +170,14 @@
 
 [绿洲聚落](https://commons.wikimedia.org/wiki/File:Tinghir_DSC_0092_%2841274419445%29.jpg) · János Korom Dr. · 19 March 2018, 13:05 · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
 
+## 达德斯峡谷 · Dadès Gorges
+
+站上发卡弯顶部的观景台回望，红岩谷壁与盘山公路像折纸一样层层收进河谷。
+
+![提斯德林蛇形盘山公路](photos/N.jpg)
+
+[提斯德林蛇形盘山公路](https://commons.wikimedia.org/wiki/File:The_zigzagging_road_of_the_Dades_Gorge_in_southern_Morocco.jpg) · Nawfal Kharbach · 20 April 2017, 11:11:37 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+
 ## 瓦尔扎扎特 · Ouarzazate
 
 从街对面看陶里尔特的角楼，窗洞的阴影比墙上的装饰更醒目。

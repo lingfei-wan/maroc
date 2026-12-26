@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.0.0",
+  "updated_at": "2026-12-20",
+  "exchange_rate": {
+    "base": "MAD",
+    "to_cny": 0.649786,
+    "source": "ExchangeRate-API (2026-12-20)"
+  },
+  "rental_car": {
+    "pickup_hub": "CMN 机场门店（同点取还，14 个计费日）",
+    "reference_vendor": "Enterprise CMN Offsite (07:00-19:00)",
+    "checklist": [
+      "书面确认非当地文字驾照认证译文及承保方对全部驾驶人的认可",
+      "确认免费里程、全险免赔额、玻璃轮胎底盘保障及偏远救援范围",
+      "如走 A 线阿特拉斯山段，出发前向门店书面确认冬季轮胎/雪链配置及加价",
+      "取车四角、油表、轮胎、里程拍照留证；还车索取押金解冻凭证"
+    ]
+  },
+  "key_bookings": [
+    {
+      "name": "马若雷勒花园（Jardin Majorelle）",
+      "rule": "必须提前官网线上预约时段，不现场售票",
+      "est_ticket_mad": 170,
+      "url": "https://tickets.jardinmajorelle.com/",
+      "verified_source": "reference/guide.md (2026-12-20)"
+    },
+    {
+      "name": "哈桑二世清真寺导览（Mosquée Hassan II）",
+      "rule": "固定时段导览，现场购票，注意礼拜日及周五/周日场次调整",
+      "est_ticket_mad": 140,
+      "url": "https://www.fmh2.ma/en/mosque/visits/paid-guided-tour",
+      "verified_source": "reference/guide.md (2026-12-20)"
+    }
+  ],
+  "official_links": {
+    "weather_alert": "https://www.marocmeteo.ma/fr/vigilance/generale",
+    "highway_traffic": "https://www.adm.co.ma/fr/le-trafic-en-temps-reel",
+    "highway_tolls": "https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau",
+    "consular_risk": "https://cs.mfa.gov.cn/ljmdd/fz_648564/mlg_650861/",
+    "embassy_notice": "https://ma.china-embassy.gov.cn/lsfw/lsbh/aqtxlstx/"
+  },
+  "emergency_numbers": {
+    "police": "190",
+    "gendarmerie": "177",
+    "ambulance_fire": "150",
+    "highway_sos": "5050",
+    "china_embassy_consular": "+212 537 666 000"
+  },
+  "winter_fallback_gates": [
+    {
+      "gate_date": "2027-02-03",
+      "location": "非斯（进中阿特拉斯前晚）",
+      "check": "核查 N8/N13（伊夫兰-米德勒特）及未来 4 天 N9 山口降雪预警",
+      "action_if_blocked": "取消山南可退酒店与沙漠营地，切换至 B 线（冬季封雪撤退备选线）"
+    },
+    {
+      "gate_date": "2027-02-07",
+      "location": "阿伊特本哈杜 / 瓦尔扎扎特（翻高阿特拉斯前晚）",
+      "check": "核查 N9（Tizi n’Tichka 山口）实时通行与降雪管制",
+      "action_if_blocked": "若 N9 封闭且 N10 西段 + A3 获证畅通，改由南线经塔鲁丹特-阿加迪尔绕返马拉喀什"
+    }
+  ]
+}
