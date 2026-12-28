@@ -14,7 +14,7 @@
 - `index.html` / `base.css` / `app.js`：目的地无关的静态交互骨架、通用布局与运行时渲染引擎（读取 `./data/*.json`，无需编译构建）
 - `theme.css`：摩洛哥冬季专属视觉主题（色板、板块色带、排印与装饰纹样）
 - `photos/`：带署名与 CC 许可的实景图（详见 [photos.md](photos.md)）
-- `comments/index.html`：行程核查意见页（发布于 `/comments/`，独立静态页，复用 `base.css` 与 `theme.css`）
+- `comments/`：意见页，独立静态页，复用 `base.css` 与 `theme.css`：行程核查（`/comments/`）与界面设计（`/comments/ui/`）
 - `reference/`：早期探索路线归档（只读参考）
 - `SCHEMA.md` & `AGENTS.md`：数据协议与 AI 协作发布规范
 
